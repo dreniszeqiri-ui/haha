@@ -1,0 +1,40 @@
+<index.html>
+<html>
+<head>
+  <title>Totally Not Hacking</title>
+  <style>
+    body {
+      background: black;
+      color: lime;
+      font-family: monospace;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Initializing hack...</h2>
+  <p id="text"></p>
+
+  <script>
+    const messages = [
+      "Connecting to target...",
+      "Bypassing firewall...",
+      "Access granted.",
+      "Downloading memes...",
+      "Almost done...",
+      "Just kidding 😂"
+    ];
+
+    let i = 0;
+    function showMessage() {
+      if (i < messages.length) {
+        document.getElementById("text").innerHTML += messages[i] + "<br>";
+        i++;
+        setTimeout(showMessage, 1000);
+      }
+    }
+
+    showMessage();
+  </script>
+</body>
+</html>
